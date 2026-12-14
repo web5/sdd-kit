@@ -28,7 +28,7 @@
 
 | Feature | 状态 | 文件 | 最后更新 |
 |---|---|---|---|
-| [`example-csv-export`](./example-csv-export/) | 已评审确认 | requirements.md · design.md · tasks.md | — |
+| [`example-csv-export`](./example-csv-export/) | 已评审确认 | requirements.md · design.md · tasks.md | 2026-12-14 |
 
 ### 空目录（0）
 
