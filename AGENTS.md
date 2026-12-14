@@ -3,7 +3,7 @@
 本仓库使用 **SDD（规格驱动开发）**。做任何非平凡改动前：
 
 1. 读 `docs/SDD-SOP.md`（怎么写）与 `docs/执行卡.md`（一页对照）
-2. 加载 skill `sdd`（`skills/sdd/SKILL.md`）
+2. 加载 skill `sdd`（`.agents/skills/sdd/SKILL.md`）
 3. 开工先跑 `npm run check:specs`
 
 ## 铁律
@@ -20,4 +20,4 @@
 
 ## 接入到你的仓库
 
-把本文件的 SDD 段落、`docs/`、`skills/sdd/`、`scripts/` 复制到你的仓库；按你的路径替换命令。`specs/example-csv-export/` 是一个可跑的示例 feature。
+把本文件的 SDD 段落、`docs/`、`.agents/skills/sdd/`、`scripts/` 复制到你的仓库；按你的路径替换命令。`specs/example-csv-export/` 是一个可跑的示例 feature。

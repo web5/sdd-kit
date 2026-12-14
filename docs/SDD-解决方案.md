@@ -247,8 +247,8 @@ Specify（requirements） → Clarify → Plan（design） → Tasks（tasks） 
 | SDD SOP（方法真源，v1.3） | `docs/SDD-SOP.md` |
 | 一页执行卡 | `docs/执行卡.md` |
 | 入口规则 | `AGENTS.md` |
-| SDD skill | `skills/sdd/SKILL.md` |
-| CodeBuddy 指针 | 可选：`.codebuddy/skills/sdd/SKILL.md` 指向 `skills/sdd/SKILL.md` |
+| SDD skill | `.agents/skills/sdd/SKILL.md` |
+| CodeBuddy 指针 | 可选：`.codebuddy/skills/sdd/SKILL.md` 指向 `.agents/skills/sdd/SKILL.md` |
 | 门禁 | `scripts/audit-specs.mjs`；可接 CI `specs-gate` |
 | 脚本 | `scripts/new-spec.mjs` · `audit-specs.mjs` · `gen-specs-index.mjs` · `report-spec-criteria.mjs` |
 | 设计背景 | 见本文件 §1/§10（web_system 实践与业界调研结论已浓缩进本方案） |

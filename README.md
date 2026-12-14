@@ -6,6 +6,13 @@
 
 ---
 
+## 先看这两篇
+
+- **想马上用起来** → [`docs/快速上手.md`](./docs/快速上手.md)：5 分钟跑通「接入 → 新建 spec → 门禁 → 交给 agent」
+- **接手历史工程** → [`docs/历史工程适配.md`](./docs/历史工程适配.md)：能做到什么程度、会产出哪些 AI 协作文档
+
+---
+
 ## 它解决什么问题
 
 | 失效 | 对应解法 |
@@ -25,8 +32,10 @@ sdd-kit/
 ├── docs/
 │   ├── SDD-解决方案.md           # 总览：为什么这么做、五层解法、落地步骤
 │   ├── SDD-SOP.md               # 方法真源：命名 / 状态 / requirements 模板 / EARS / 验收
-│   └── 执行卡.md                 # 一页对照：阶段 ↔ 产物 ↔ 命令 ↔ 门禁
-├── skills/sdd/SKILL.md          # agent skill（跨 agent 复用）
+│   ├── 执行卡.md                 # 一页对照：阶段 ↔ 产物 ↔ 命令 ↔ 门禁
+│   ├── 快速上手.md               # 5 分钟接入与跑通
+│   └── 历史工程适配.md           # 存量工程能做到什么、产出哪些 AI 协作文档
+├── .agents/skills/sdd/SKILL.md          # agent skill（跨 agent 复用）
 ├── scripts/
 │   ├── new-spec.mjs             # 新建 feature 骨架（可执行生成器）
 │   ├── audit-specs.mjs          # 静态门禁 R1–R8
@@ -60,7 +69,7 @@ npm run specs:sizes                 # 体积提示（只提示，不阻断）
 
 ## 接入已有仓库
 
-1. 复制 `scripts/`、`docs/SDD-SOP.md`（可改名）、`skills/sdd/`、`AGENTS.md` 到你的仓库；
+1. 复制 `scripts/`、`docs/SDD-SOP.md`（可改名）、`.agents/skills/sdd/`、`AGENTS.md` 到你的仓库；
 2. 把 `package.json` 的 scripts 加到你的 `package.json`；
 3. 建 `specs/` 目录；按 `docs/SDD-SOP.md` 的章节目录开始用 `new:spec`；
 4. 可选：CI 增加 `npm run check:specs` + `npm run specs:index:check`；
