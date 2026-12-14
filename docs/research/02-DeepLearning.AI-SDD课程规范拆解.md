@@ -67,15 +67,17 @@ repo/
 ## 6. 我们借鉴了 / 没照搬
 
 **借鉴**：
-- `validation.md` 独立成文件（自动命令 + 断言 + 手工清单 + DoD + 本期不做）
-- roadmap 的 phase 化（小步、可独立交付、每期 replan）
-- 3 问访谈作为轻量入口（Scope / Decisions / Context）
+- 验收要可执行（自动命令 + 断言 + 手工检查 + DoD 的思路）——没有另建 `validation.md`，而是放进 requirements 的验收判据与锚点
+- 先问再写（Clarify 阶段一次问清 Scope / Decisions / Context）
 - 流程 skill 化（跨 agent 复用）
+- 小步、可独立交付（落成 feature 拆分与 tasks，没有采用 roadmap phase）
 
 **没照搬**：
-- 无 EARS / 锚点（需求本身不够精确，全靠 validation 兜）
-- 无状态机 / 机器门（68+ feature 的存量会漂移）
+- 三份宪法（mission / tech-stack / roadmap）文件形态
+- `validation.md` 独立成文件
 - 日期目录（找「当前规格」要拼历史，不适合存量仓库）
+- 无 EARS / 锚点（需求本身不够精确，全靠 validation 兜）
+- 无状态机 / 机器门（存量一大就漂移）
 - 绿地假设（legacy 只用一课带过）
 
 ## 7. 参考
