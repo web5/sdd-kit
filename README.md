@@ -34,7 +34,8 @@ sdd-kit/
 │   ├── SDD-SOP.md               # 方法真源：命名 / 状态 / requirements 模板 / EARS / 验收
 │   ├── 执行卡.md                 # 一页对照：阶段 ↔ 产物 ↔ 命令 ↔ 门禁
 │   ├── 快速上手.md               # 5 分钟接入与跑通
-│   └── 历史工程适配.md           # 存量工程能做到什么、产出哪些 AI 协作文档
+│   ├── 历史工程适配.md           # 存量工程能做到什么、产出哪些 AI 协作文档
+│   └── research/                # 4 份调研摘要：工具对比 / 课程拆解 / 团队实践 / Agent 上下文
 ├── .agents/skills/sdd/SKILL.md          # agent skill（跨 agent 复用）
 ├── scripts/
 │   ├── new-spec.mjs             # 新建 feature 骨架（可执行生成器）
@@ -101,7 +102,7 @@ L4 度量     report-spec-criteria / --sizes
 
 ## 来源
 
-`web_system` 的 SDD 实践（SOP v1.3、`audit-specs` 门禁、`sdd` skill、体积治理）。更详细的背景、业界对比与版本取舍见 `docs/SDD-解决方案.md`。
+`web_system` 的 SDD 实践（SOP v1.3、`audit-specs` 门禁、`sdd` skill、体积治理）。更详细的背景、业界对比与版本取舍见 `docs/SDD-解决方案.md`；调研依据见 [`docs/research/`](./docs/research/README.md)。
 
 ## 许可
 
