@@ -1,0 +1,17 @@
+{
+  "name": "sdd-kit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Spec-Driven Development (SDD) toolkit: specs conventions, gates, and an agent skill.",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "new:spec": "node scripts/new-spec.mjs",
+    "check:specs": "node scripts/audit-specs.mjs",
+    "specs:index": "node scripts/gen-specs-index.mjs",
+    "specs:index:check": "node scripts/gen-specs-index.mjs --check",
+    "specs:sizes": "node scripts/report-spec-criteria.mjs --sizes",
+    "specs:report": "node scripts/report-spec-criteria.mjs --json"
+  }
+}
