@@ -1,0 +1,21 @@
+name: specs-gate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  specs-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Specs gate (R1–R8)
+        run: npm run check:specs
+      - name: Index consistency
+        run: npm run specs:index:check
+      - name: Size report (notice)
+        run: npm run specs:sizes
