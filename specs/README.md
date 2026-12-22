@@ -29,7 +29,7 @@
 | Feature | 状态 | 文件 | 最后更新 |
 |---|---|---|---|
 | [`example-csv-export`](./example-csv-export/) | 已评审确认 | requirements.md · design.md · tasks.md | 2026-12-14 |
-| [`sdd-skill-full-delivery`](./sdd-skill-full-delivery/) | 已实现 | requirements.md · design.md · tasks.md | — |
+| [`sdd-skill-full-delivery`](./sdd-skill-full-delivery/) | 已实现 | requirements.md · design.md · tasks.md | 2026-12-22 |
 
 ### 空目录（0）
 
